@@ -27,6 +27,7 @@ Sr. No. | Button | Meaning |
 10 | = | Equals to or Result
 
 ## How to use the Calculator App
+
 ### Steps
 Here are the steps to open and make any operations between numbers on the Calculator App.
 
