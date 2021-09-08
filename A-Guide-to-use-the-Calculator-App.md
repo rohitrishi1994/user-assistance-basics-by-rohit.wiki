@@ -3,6 +3,7 @@ In this topic, you will learn to use the Calculator app on your smartphone.
 1. [What is Calculator used for?](#What-is-Calculator-used-for?)
 2. [Calculator buttons and their meanings](#Calculator-buttons-and-their-meanings)
 3. [How to use the Calculator App with steps and examples](#How-to-use-the-Calculator-App)
+
 ## What is Calculator used for?
 The Calculator is used to perform basic arithmetic operations such as:
 * Addition
