@@ -30,6 +30,8 @@ Sr. No. | Button | Meaning |
 ### Steps
 Here are the steps to open and make any operations between numbers on the Calculator App.
 
+![Calculator App](https://github.com/rohitrishi1994/user-assistance-basics-by-rohit/blob/main/f39f4ba86755e8f939280da7e7b7b7d2.png?raw=true)
+
 1. Open the Calculator App by tapping on the Calculator icon.
 2. Input first number.
 3. Press the button for the desired operation.
