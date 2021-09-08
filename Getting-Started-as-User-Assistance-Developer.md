@@ -1,4 +1,4 @@
-# Welcome to user-assistance-basics-by-rohit!
+# Welcome to user-assistance-basics-by-Rohit!
 ## My first attempt.
 * Here is the documentation. I will keep working on the page.
 ### Table of Contents
